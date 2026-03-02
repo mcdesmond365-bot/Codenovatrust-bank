@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>NovaTrust Digital Bank</title>
+<style>
+body {
+  font-family: Arial;
+  background: #0d1b2a;
+  color: white;
+  text-align: center;
+}
+.container {
+  margin-top: 50px;
+}
+.card {
+  background: #1b263b;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px;
+}
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 5px;
+  background: gold;
+  font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>NovaTrust Digital Bank</h1>
+  
+  <div class="card">
+    <h2>Account Balance</h2>
+    <h1 id="balance">$5000</h1>
+    <button onclick="addMoney()">Add $100</button>
+  </div>
+  
+  <div class="card">
+    <h2>Fake Credit Score</h2>
+    <h1 id="score">650</h1>
+    <button onclick="increaseScore()">Improve Score</button>
+  </div>
+</div>
+
+<script>
+let balance = 5000;
+let score = 650;
+
+function addMoney() {
+  balance += 100;
+  document.getElementById("balance").innerText = "$" + balance;
+}
+
+function increaseScore() {
+  score += 5;
+  document.getElementById("score").innerText = score;
+}
+</script>
+
+</body>
+</html>
